@@ -335,3 +335,34 @@ ul.credits li { margin: 3px 0; }
   .fig.right { float: none; width: auto; margin: .4em 0 1.2em; max-width: 320px; }
   .banner { flex-wrap: wrap; }
 }
+
+/* quotes */
+.qstrip { display: block; margin: 18px 0 0; padding: 16px 20px 14px 56px; position: relative; border-radius: 12px; background: var(--card);
+  border: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+.qstrip:hover { border-color: var(--gold); color: var(--ink); }
+.qstrip .qmark { position: absolute; left: 16px; top: 2px; font-family: var(--serif); font-size: 3.4rem; color: var(--gold); line-height: 1; }
+.qstrip .qt { display: block; font-family: var(--serif); font-size: 1.18rem; font-style: italic; line-height: 1.45; }
+.qstrip .qs { display: block; margin-top: 6px; font-size: .86rem; color: var(--muted); }
+.qday { background: var(--head); color: var(--head-ink); border-radius: 14px; padding: 22px 28px; margin: 18px 0 22px; }
+.qday:empty { display: none; }
+.qday .kicker { color: var(--gold); }
+.qday blockquote { font-family: var(--serif); font-size: 1.55rem; line-height: 1.4; margin: 8px 0 10px; font-style: italic; }
+.qday a { color: var(--head-mut); }
+.qday a:hover { color: #fff; }
+.qchips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+.qchip { border-radius: 999px; padding: 5px 12px; font-size: .88rem; background: var(--card); }
+.qchip span { color: var(--muted); font-size: .8rem; margin-left: 2px; }
+.qchip.on { background: var(--head); color: var(--head-ink); border-color: var(--head); }
+.qchip.on span { color: var(--head-mut); }
+.qgrid { columns: 3 300px; column-gap: 16px; }
+.qcard { break-inside: avoid; margin: 0 0 16px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 12px; }
+.qcard[data-known] { border-left: 3px solid var(--gold); }
+.qcard blockquote { margin: 0 0 10px; font-family: var(--serif); font-size: 1.12rem; line-height: 1.5; }
+.qcard figcaption { font-size: .84rem; color: var(--muted); }
+.qcard figcaption a { font-family: var(--serif); font-size: .98rem; }
+.qtools { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.qtools .chip { font-size: .76rem; padding: 2px 9px; }
+.qtools .qcopy { margin-left: auto; padding: 2px 10px; font-size: .78rem; }
+.qtools .qlink { color: var(--muted); text-decoration: none; font-size: .9rem; }
+.qcard.flash { box-shadow: 0 0 0 3px var(--mark); }
+@media (max-width: 560px) { .qday blockquote { font-size: 1.25rem; } .qday { padding: 18px 18px; } }

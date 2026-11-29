@@ -10,6 +10,7 @@ import subprocess
 import sys
 
 from bible import BOOKS, BY_ID, ORDER, fmt_ref, parse_ref
+import quotes
 import story
 from sermon_text import read_text
 
@@ -62,7 +63,7 @@ def words_label(n):
 # ------------------------------------------------------------------------------------------------
 # page frame
 # ------------------------------------------------------------------------------------------------
-NAV = [("", "Home"), ("search/", "Search"), ("sermons/", "Sermons"), ("scripture/", "Scripture"), ("story/", "His Story"), ("about/", "About")]
+NAV = [("", "Home"), ("search/", "Search"), ("sermons/", "Sermons"), ("scripture/", "Scripture"), ("quotes/", "Quotes"), ("story/", "His Story"), ("about/", "About")]
 
 
 def page(path, title, body, root, desc="", active="", slim=False, scripts=(), head_extra="", canonical=None):
@@ -525,6 +526,8 @@ def build(args):
     build_scripture(meta, texts, cites)
     build_search()
     build_about(meta, volumes, total_words, studies)
+    n_quotes = quotes.build(page, SITE, meta)
+    print(f"  Quotes page ({n_quotes} quotations)")
     story.check_quotes()
     story.life_page(page, meta)
     n_slides = story.story_page(SITE, meta, texts, daily, FONTS, collections.Counter(m["year"] for m in meta if m.get("year")))
@@ -583,6 +586,7 @@ or <a href="#" id="random">open one at random</a>.</p>
 <img src="assets/img/portrait-1885.jpg" alt="">
 <span><b>His Story</b> The life of the “Prince of Preachers” in 23 slides: the snowy morning he was converted, the crowds,
 the disaster, the depression, the last sermon.</span><span class="banner-go">Watch ▶</span></a>
+<a class="qstrip" id="qstrip" href="quotes/" hidden></a>
 <div class="tiles">
 <div class="tile"><b>{len(meta):,}</b><span>sermons</span></div>
 <div class="tile"><b>63</b><span>volumes, 1855–1917</span></div>
@@ -593,6 +597,7 @@ the disaster, the depression, the last sermon.</span><span class="banner-go">Wat
 <div class="card"><h3>Preached on <span id="today-date">this day</span></h3><ul class="list" id="today"><li class="m">Loading…</li></ul></div>
 <div class="card"><h3>Well-known sermons</h3><ul class="list">{fam}</ul></div>
 <div class="card"><h3>Ways to explore</h3><ul class="list">
+<li><a class="t" href="quotes/">Quotes</a><div class="m">Hundreds of his sayings, each linked to the sermon it comes from.</div></li>
 <li><a class="t" href="search/">Full-text search</a><div class="m">Every word of every sermon, with filters for volume, year and book of the Bible.</div></li>
 <li><a class="t" href="scripture/">By Scripture</a><div class="m">See which chapters he preached from, then read every sermon on a passage.</div></li>
 <li><a class="t" href="sermons/">All sermons</a><div class="m">Sort and filter by title, text, date, volume or length.</div></li>
@@ -799,7 +804,7 @@ def build_misc(meta):
 <p>That page isn’t here. Try the <a href="/spurgeons-sermons/">home page</a>, <a href="/spurgeons-sermons/search/">search</a>
 or the <a href="/spurgeons-sermons/sermons/">list of sermons</a>.</p>"""
     page("404.html", "Page not found", body, "/spurgeons-sermons/", desc="")
-    urls = [SITE_URL, SITE_URL + "search/", SITE_URL + "sermons/", SITE_URL + "scripture/", SITE_URL + "story/", SITE_URL + "about/", SITE_URL + "about/site/"]
+    urls = [SITE_URL, SITE_URL + "search/", SITE_URL + "sermons/", SITE_URL + "scripture/", SITE_URL + "quotes/", SITE_URL + "story/", SITE_URL + "about/", SITE_URL + "about/site/"]
     urls += [f"{SITE_URL}sermons/{m['id']}/" for m in meta]
     urls += [f"{SITE_URL}volumes/{v}/" for v in sorted({m['volume'] for m in meta})]
     urls += [f"{SITE_URL}scripture/{slug(b[1])}/" for b in BOOKS]

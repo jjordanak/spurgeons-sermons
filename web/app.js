@@ -71,6 +71,14 @@
         '<p class="small" style="margin:0 0 12px">' + esc(d[3]) + "</p>" +
         '<a class="btn" href="' + url + '">Read this sermon</a>';
     }
+    var strip = $("#qstrip");
+    if (strip) fetch(ROOT + "data/quotes.json").then(function (r) { return r.json(); }).then(function (qs) {
+      var now3 = new Date(), dd = Math.floor(Date.UTC(now3.getFullYear(), now3.getMonth(), now3.getDate()) / 864e5);
+      var q = qs[(dd * 40503 + 7) % qs.length];
+      strip.innerHTML = '<span class="qmark" aria-hidden="true">“</span><span class="qt">' + esc(q.t) + '</span><span class="qs">' + esc(q.n) +
+        ", " + esc(q.l) + ' · <u>More quotations</u></span>';
+      strip.hidden = false;
+    }).catch(function () {});
     var rnd = $("#random");
     if (rnd) rnd.addEventListener("click", function (e) {
       e.preventDefault();
@@ -202,7 +210,10 @@
     }
   }
 
-  /* ---------- search box on the home page goes to the search page ---------- */
+  /* ---------- on narrow screens, scroll the menu so the current page's tab is visible ---------- */
+  var navOn = $(".tabs a.on"), nav = $(".tabs");
+  if (navOn && nav && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, navOn.offsetLeft - 24);
+
   homePage();
   listPage();
   sermonPage();

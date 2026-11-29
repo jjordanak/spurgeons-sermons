@@ -13,6 +13,9 @@ Live site: https://jjordanak.github.io/spurgeons-sermons/
 * **Sermon pages**: the text with his numbered divisions as an outline, a link on every paragraph, Scripture read and
   hymns sung, his exposition of the reading, previous/next, and other sermons on the same chapter.
 * **Home**: a sermon for each day of the year, sermons preached on today's date, and well-known sermons.
+* **Quotes** (`/quotes/`): 336 quotations, from his best-known sayings to lines chosen from across the sermons, by topic,
+  searchable, with a quotation of the day; each links to its paragraph. The list is `quotes.json` (sermon, paragraph, exact
+  words, topic); the build leaves out, with a warning, any quotation that no longer matches the text.
 * **His Story** (`/story/`): his life in 23 full-screen slides: animated numbers and charts drawn from the sermons
   themselves, period pictures, and his own words linked to the paragraph they come from. Arrow keys, swipe, dots, autoplay (P),
   full screen (F); every slide has its own link (`/story/#10`).

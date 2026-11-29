@@ -107,7 +107,7 @@ def cmd_import(args):
                 "label": number_label(s, sid),
                 "series": v["series"],
                 "volume": v["volume"],
-                "title": ov.get("title") or (clean_title(s["title"]) if len(s["title"]) <= 100
+                "title": ov.get("title") or (clean_title(s["title"]) if 0 < len(clean_title(s["title"])) <= 100
                                              else title_from_heading(doc["heading"]) or clean_title(s["title"])[:100]),
                 "scripture": s.get("scripture"),
                 "date": date,
