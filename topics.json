@@ -1,0 +1,12 @@
+[
+  {"group": "God", "topics": ["The Sovereignty of God", "The Love of God", "The Faithfulness of God", "The Holiness and Justice of God", "Providence", "The Trinity", "The Holy Spirit"]},
+  {"group": "Christ", "topics": ["The Person of Christ", "The Cross and Atonement", "The Resurrection", "Christ's Reign and Intercession", "The Second Coming", "Communion with Christ", "Union with Christ"]},
+  {"group": "Salvation", "topics": ["Grace", "Election", "The Covenant", "Justification", "Faith", "Repentance", "The New Birth", "Assurance", "Adoption", "Sanctification", "Perseverance", "Law and Gospel", "The Gospel Invitation"]},
+  {"group": "Sin and the Last Things", "topics": ["Sin", "Temptation", "Satan and Spiritual Warfare", "Backsliding", "Self-Examination", "Death", "Judgment", "Hell", "Heaven"]},
+  {"group": "The Christian Life", "topics": ["Prayer", "The Word of God", "Worship and Praise", "Thanksgiving", "Obedience", "Holiness", "Humility", "Love", "Joy", "Peace", "Hope", "Patience", "Contentment", "Courage", "Zeal", "Watchfulness", "The Fear of God", "Worldliness"]},
+  {"group": "Trials and Comfort", "topics": ["Suffering and Affliction", "Comfort", "Doubt and Despondency", "Fear and Anxiety", "Old Age"]},
+  {"group": "Church and Service", "topics": ["The Church", "Baptism", "The Lord's Supper", "Christian Unity", "Christian Service", "Soul-Winning", "Missions", "Preaching and Ministry", "Revival", "Giving and Stewardship"]},
+  {"group": "Home and Daily Life", "topics": ["Family and Home", "Children and Young People", "Work and Daily Life"]},
+  {"group": "Bible Themes", "topics": ["Christ in the Old Testament", "Bible Characters", "The Miracles of Jesus", "The Parables", "Israel"]},
+  {"group": "Occasions", "topics": ["New Year", "Christmas", "Easter", "Harvest and Nature", "Public Events"]}
+]

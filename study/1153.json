@@ -1,0 +1,123 @@
+{
+ "one_sentence": "Believers are one with Christ as Eve was with Adam, sharing his nature, drawn from his side, wholly his, and vitally united to him, which secures their safety, his love, and coming glory.",
+ "overview": "Preaching before the Lord's Supper, Spurgeon first \"fences the table\" with questions drawn from Ephesians 1, so that only believers claim the text. He then explains Ephesians 5:30 in the light of Adam's words over Eve and finds five meanings: similarity of nature, intimate relationship, mysterious extraction, loving possession and vital union. He closes by showing what this union secures: eternal safety, Christ's love, nourishing and cherishing, a spotless presentation, and a share in Christ's glory.",
+ "intro": {
+  "para": 1,
+  "summary": "Spurgeon calls the text the mystery of mysteries, meant to be fed upon like manna. Like the Scottish \"fencing of the table,\" he urges hearers to examine whether they are chosen, adopted, accepted in the Beloved and washed in the blood. Then he throws the door wide open to every believer, however great a sinner he once was."
+ },
+ "points": [
+  {
+   "para": 9,
+   "title": "What Does the Text Mean?",
+   "summary": "Reading the text through Genesis 2, Spurgeon finds five meanings. Christ shares our nature, and we share His. He holds the closest marriage relationship with His people. The church was drawn from His wounded side as Eve came from Adam's. He possesses us wholly. Most deeply, there is a vital union: we are members of His body, essential to His fullness.",
+   "scripture": []
+  },
+  {
+   "para": 22,
+   "title": "What Does the Text Secure?",
+   "summary": "Union with Christ secures the believer's eternal safety, for while the head is above water the feet cannot drown, yet it never licenses sin. It secures Christ's love, since no man ever hated his own flesh, and with it His nourishing and cherishing. It also secures a final presentation without spot or wrinkle and a share in all His glory.",
+   "scripture": [
+    "John 14:19",
+    "John 10:28",
+    "Ephesians 5:29",
+    "Ephesians 5:27",
+    "Romans 8:17",
+    "1 Thessalonians 4:17"
+   ]
+  }
+ ],
+ "conclusion": {
+  "para": 28,
+  "summary": "Spurgeon invites believers to come to the Communion Table in this spirit. He then warns the unconverted that they are condemned already, prays that they may find no rest until they arise and go to the Father, and urges them to plead Christ's blood so they too may say, \"We are members of His body.\""
+ },
+ "quotes": [
+  {
+   "para": 3,
+   "text": "This little word, “we,” is like the door of Noah’s ark—it shuts out and shuts in. Does it shut us out or in?"
+  },
+  {
+   "para": 6,
+   "text": "God save me from preaching and you from believing in a bloodless theology! It is a dead theology!"
+  },
+  {
+   "para": 20,
+   "text": "The idea of a Savior is lost, apart from the saved; He is a head without a body if there are no members; without His people Jesus is but a King without subjects, and a Shepherd without a flock."
+  },
+  {
+   "para": 10,
+   "text": "Remember, Christ was not a deified man; neither was He a humanized God! He was perfectly God, and at the same time perfectly man; made like unto His brethren in all things."
+  },
+  {
+   "para": 24,
+   "text": "I hate no part of my body, not even when it aches; I hate it not, but love it still—it is a part of myself—and so does Jesus love His people!"
+  }
+ ],
+ "illustrations": [
+  {
+   "para": 2,
+   "title": "Fencing the Table",
+   "summary": "Spurgeon borrows the Scottish practice of warning unworthy communicants away. He applies it to the text, which he treats as a richly loaded table meant only for believers."
+  },
+  {
+   "para": 16,
+   "title": "Eve Taken from Adam's Side",
+   "summary": "As Eve was drawn from the sleeping Adam, the church came from the wounded side of the second Adam, close to His heart. The nail prints remain as the memorial of her origin."
+  },
+  {
+   "para": 22,
+   "title": "Head Above Water",
+   "summary": "While a man's head is above water his feet cannot drown. So while Christ the head is in glory, even the lowest member is safe."
+  },
+  {
+   "para": 23,
+   "title": "Comfort in Illness",
+   "summary": "During a night of bitter pain that kept him from preaching, Spurgeon was comforted by the words \"no man ever yet hated his own flesh.\" Christ may chasten His people, but He never abhors them."
+  }
+ ],
+ "application": [
+  "Examine honestly whether you are trusting Christ's blood and are accepted in the Beloved before you claim this text's comforts.",
+  "When you feel lonely or orphaned, remember that your Maker is your Husband and you are bone of His bones.",
+  "Give your whole affection to Christ, since spirit, soul and body were bought by His blood.",
+  "In affliction, trust that Christ may chasten you but can never hate His own flesh.",
+  "Mourn your spots and wrinkles rather than excuse them, while you look forward to being presented without blemish."
+ ],
+ "questions": [
+  "Why does Spurgeon \"fence the table\" before expounding the text, and what questions does he ask from Ephesians 1?",
+  "What five meanings does Spurgeon draw from Adam's words about Eve?",
+  "How does Spurgeon guard the doctrine of the saints' safety against abuse?",
+  "What is the difference between Christ's nourishing and cherishing His people?"
+ ],
+ "terms": [
+  {
+   "term": "Fencing the table",
+   "note": "A Scottish Presbyterian practice of warning unworthy people not to take Communion before the Lord's Supper is served."
+  },
+  {
+   "term": "Harlot of the seven hills",
+   "note": "Spurgeon's term for the Roman Catholic Church, drawn from Revelation 17 and Rome's seven hills."
+  },
+  {
+   "term": "Clusters of Eshcol",
+   "note": "The great grape clusters the spies brought back from Canaan (Numbers 13), here used as an image of rich spiritual fruit."
+  },
+  {
+   "term": "Camphire",
+   "note": "An old word for henna, a fragrant plant mentioned in the Song of Solomon."
+  }
+ ],
+ "topics": [
+  "Union with Christ",
+  "The Person of Christ",
+  "Perseverance",
+  "The Lord's Supper"
+ ],
+ "id": "1153",
+ "model": "claude-opus-5-5",
+ "generated": "2026-11-29",
+ "usage": {
+  "input_tokens": 11532,
+  "output_tokens": 2022,
+  "cache_read_input_tokens": 3984,
+  "cache_creation_input_tokens": 0
+ }
+}

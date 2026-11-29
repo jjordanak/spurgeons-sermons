@@ -1,0 +1,139 @@
+{
+ "one_sentence": "Because the Lord is Jehovah who never changes in essence, attributes, plans, promises, threats or love, His chosen people are preserved from being consumed.",
+ "overview": "In the first sermon of the New Park Street Pulpit, Spurgeon invites his hearers to the humbling, expanding and comforting study of God. He expounds God's immutability, argues for it from His being, perfection, infinity and history (answering the case of Hezekiah), identifies the 'sons of Jacob' as God's elect, tried and praying people, and shows that God's changelessness alone keeps them from being consumed.",
+ "intro": {
+  "para": 1,
+  "summary": "Spurgeon claims the proper study of God's elect is God. The subject humbles the mind, expands it and consoles the soul, so he invites hearers to plunge into the Godhead's deepest sea, taking up one view: God's immutability."
+ },
+ "points": [
+  {
+   "para": 4,
+   "title": "An Unchanging God",
+   "summary": "God changes not in essence (unlike mountains, oceans and our bodies, and not even by the incarnation), nor in attributes, plans, promises, threats or the objects of His love. He then argues from God's being, perfection, infinity and fulfilled prophecy, and explains Hezekiah's recovery as no real change.",
+   "scripture": [
+    "Malachi 3:6",
+    "James 1:17",
+    "Hebrews 6:18",
+    "Mark 16:16",
+    "Hebrews 10:31",
+    "Isaiah 38:1-5"
+   ]
+  },
+  {
+   "para": 18,
+   "title": "The Persons to Whom This Unchangeable God Is a Benefit",
+   "summary": "The 'sons of Jacob' are God's elect, people of peculiar rights and titles, of peculiar manifestations like Bethel and Peniel, of peculiar trials like Jacob's hard life, and of peculiar character, marked by faith and prayer. He warns prayerless hearers sharply.",
+   "scripture": [
+    "Romans 9:11-13",
+    "John 1:12",
+    "Genesis 28:12",
+    "Genesis 32:24-30",
+    "Genesis 42:36",
+    "Revelation 22:14"
+   ]
+  },
+  {
+   "para": 23,
+   "title": "The Benefit: They Are Not Consumed",
+   "summary": "But for God's unchanging love believers would be consumed in hell, or given up to sin in this life. Spurgeon recalls being dragged to the brink of sin and rescued. Self, the devil and God's own just anger would have consumed us, but His love, given without works, cannot be broken by bad works.",
+   "scripture": [
+    "John 3:18",
+    "Daniel 3:22"
+   ]
+  }
+ ],
+ "conclusion": {
+  "para": 27,
+  "summary": "Spurgeon hands the text to the 'sons of Jacob' to feed on. Friends, ministers, property and health may all change, but God's heart, whose name is Love, never alters."
+ },
+ "quotes": [
+  {
+   "para": 10,
+   "text": "You have been shaken on the rock, not the rock under you."
+  },
+  {
+   "para": 27,
+   "text": "Let everything flee away—there is one place where change cannot put his finger. There is one name on which mutability can never be written. There is one heart which never can alter. That heart is God’s—that name Love—"
+  },
+  {
+   "para": 3,
+   "text": "Then go plunge yourself in the Godhead’s deepest sea—be lost in His immensity. And you shall come forth as from a couch of rest, refreshed and invigorated."
+  },
+  {
+   "para": 26,
+   "text": "Since their good works did not win His affection, bad works cannot sever that affection—since their righteousness did not bind His love to them, so their wickedness cannot snap the golden links."
+  },
+  {
+   "para": 7,
+   "text": "His strong love stands like a granite rock unmoved by the hurricanes of our iniquity."
+  }
+ ],
+ "illustrations": [
+  {
+   "para": 11,
+   "title": "Lying Flat on the Promise",
+   "summary": "A Black believer explains his constant joy: he throws himself flat on the promise, while the downcast gentleman merely stands on it and is blown over."
+  },
+  {
+   "para": 10,
+   "title": "Bank of England Notes",
+   "summary": "Just as no one would accept banknotes that might not be honoured, no one could trust Scripture if God might alter a promise."
+  },
+  {
+   "para": 16,
+   "title": "Hezekiah's Fifteen Years",
+   "summary": "Isaiah's message was spoken as human probability, with God's foreknown 'but' following prayer; Manasseh, ancestor of Christ, was not yet born."
+  },
+  {
+   "para": 24,
+   "title": "On the Brink of the Precipice",
+   "summary": "Spurgeon describes being dragged by temptation to the edge of sin and pulled back by a strong arm, preserved because the Lord changes not."
+  }
+ ],
+ "application": [
+  "When a promise seems tasteless, ask whether you have changed rather than doubting God's word.",
+  "Cast yourself fully on God's promises and leave their fulfilment to Him.",
+  "Examine whether you are a person of faith and prayer, a true 'son of Jacob'.",
+  "In loss of friends, health or property, rest in the one heart that never alters.",
+  "Do not trust morality; God's unchanging word says, 'He that believes not shall be damned.'"
+ ],
+ "questions": [
+  "In what ways does Spurgeon say God does not change, and which gives you most comfort?",
+  "How does Spurgeon answer the objection from Hezekiah's recovery?",
+  "What marks of the 'sons of Jacob' does he describe, and how do they apply today?",
+  "Why does Spurgeon say believers would be 'consumed' if God changed?"
+ ],
+ "terms": [
+  {
+   "term": "Hypostatical union",
+   "note": "The theological term for the union of the divine and human natures in the one person of Christ."
+  },
+  {
+   "term": "Semper idem",
+   "note": "Latin for 'always the same'."
+  },
+  {
+   "term": "John Newton",
+   "note": "Former slave-trader turned evangelical clergyman (1725–1807), author of 'Amazing Grace'."
+  },
+  {
+   "term": "Mahanaim and Peniel",
+   "note": "Places where Jacob met angels and wrestled with God (Genesis 32)."
+  }
+ ],
+ "topics": [
+  "The Faithfulness of God",
+  "Perseverance",
+  "Election",
+  "Comfort"
+ ],
+ "id": "1",
+ "model": "claude-opus-5-5",
+ "generated": "2026-11-29",
+ "usage": {
+  "input_tokens": 11553,
+  "output_tokens": 1959,
+  "cache_read_input_tokens": 0,
+  "cache_creation_input_tokens": 3984
+ }
+}

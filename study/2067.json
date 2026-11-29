@@ -1,0 +1,138 @@
+{
+ "one_sentence": "Like the wind, the Holy Spirit works freely, sovereignly and mysteriously, and the person born of the Spirit becomes a mystery to the world and even to himself.",
+ "overview": "Spurgeon expounds Christ's comparison of the Spirit to the wind. He first draws minor lessons: the Spirit's work is unexpected, inexplicable, free, sovereign, varied and manifest. He then dwells on the mystery of where the Spirit's work begins and how far it may go. Finally he describes the regenerate man as a living paradox, and closes by urging the unconverted to be born again through looking to the lifted-up Christ.",
+ "intro": {
+  "para": 1,
+  "summary": "Christ fits boundless teaching into short sentences. A world without wind would stagnate, and a church without the Spirit would be far worse. Spurgeon calls hearers to adore the Spirit and seek Him in every holy engagement, then announces his three divisions."
+ },
+ "points": [
+  {
+   "para": 3,
+   "title": "Certain Minor Lessons",
+   "summary": "The Spirit, like the wind, is unexpected: He may save a prince, a backslider or a Saul of Tarsus. He is inexplicable, free and absolutely sovereign, against a 'new theology' that makes man God's chief end. His operations vary, from the Spirit of burning to gentle dew. Yet His work is manifest, heard in Word and conscience, and Spurgeon longs for a cyclone of the Spirit.",
+   "scripture": [
+    "Romans 9:15-16",
+    "Malachi 3:2",
+    "Isaiah 40:7",
+    "1 Kings 19:12",
+    "Genesis 49:21",
+    "Jeremiah 23:29"
+   ]
+  },
+  {
+   "para": 10,
+   "title": "The Mystery Taught by the Symbol of the Wind",
+   "summary": "We know the Spirit moves toward righteousness, but not where His work begins. Many cannot name the day of their conversion, and much hidden preparation, even godly parentage, goes before. Graces such as faith and repentance turn together like spokes of a wheel. Nor can we tell where it goes: a new convert may become a Livingstone or a Luther, and believers will at last be like Christ.",
+   "scripture": [
+    "1 John 3:2",
+    "Romans 8:29"
+   ]
+  },
+  {
+   "para": 15,
+   "title": "The Mystery of the Man Himself",
+   "summary": "The Spirit-born man cannot describe his new birth and is a puzzle even to himself, a mixture of old and new. The world cannot understand his groans amid prosperity, his peace in conflict, his riches in poverty. He soars and sinks like Elijah before Ahab's chariot and under the juniper. Words like 'spirituality' and 'unction' he knows but cannot define.",
+   "scripture": [
+    "Romans 7:24-25",
+    "1 Kings 18:46",
+    "1 Kings 19:4-8",
+    "John 15:19",
+    "Matthew 11:19"
+   ]
+  }
+ ],
+ "conclusion": {
+  "para": 19,
+  "summary": "Spurgeon addresses the unconverted, to whom all this sounds foreign, urging that they must be born again, and points them to the Son of Man lifted up like Moses' serpent. Whoever trusts Him has the Spirit's work begun, which He will perfect."
+ },
+ "quotes": [
+  {
+   "para": 6,
+   "text": "But I hear now, according to the new theology, that the chief end of God is to glorify man and enjoy him forever. Yet this is the turning of things upside down!"
+  },
+  {
+   "para": 10,
+   "text": "I would to God that we had a cyclone of the Holy Spirit! What a sweep it would make of a great many rotten church buildings which now stand upright!"
+  },
+  {
+   "para": 12,
+   "text": "A repentance that has no faith in it is no repentance; a faith that has no repentance with it is no faith. These gracious products are like the spokes of a wheel, they all move at the same time!"
+  },
+  {
+   "para": 3,
+   "text": "He that knows the work of the Holy Spirit must have learned to expect the unexpected."
+  },
+  {
+   "para": 16,
+   "text": "This is a mysterious business—a man in poverty, rich; a man in affliction, rejoicing; and a man alone, yet in the best of company!"
+  }
+ ],
+ "illustrations": [
+  {
+   "para": 3,
+   "title": "The Changeable English Weather",
+   "summary": "A southwest thaw one day, a north frost the next; weather vanes are needed because no one can predict the wind, just as the Spirit's next work is unpredictable."
+  },
+  {
+   "para": 7,
+   "title": "Praying to Be Filled",
+   "summary": "As a youth Spurgeon asked a praying brother if he knew what he asked, since the Spirit comes as a Spirit of judgment and burning."
+  },
+  {
+   "para": 13,
+   "title": "Luther's Father",
+   "summary": "When the miner taught little Martin about Christ he could not foresee how the Spirit would use his son to bless the world."
+  },
+  {
+   "para": 15,
+   "title": "Either the World or I Am Altered",
+   "summary": "A convert told Spurgeon that either the world had changed or he had, showing how new birth transforms everything."
+  }
+ ],
+ "application": [
+  "Expect the Spirit to work in unlikely people, and pray for those you have given up on.",
+  "Do not despair if you cannot date your conversion; look for present faith in Christ.",
+  "Never go to prayer, work or singing without seeking the Spirit's life in it.",
+  "Don't think you have reached the limit of grace; seek ten times more.",
+  "Don't expect the world to understand your inner joys and sorrows as a Christian."
+ ],
+ "questions": [
+  "What different characteristics of the wind does Spurgeon apply to the Spirit, and which strikes you most?",
+  "Why does Spurgeon hesitate to pray lightly to be filled with the Spirit?",
+  "How does he comfort those who cannot name the day of their conversion?",
+  "In what ways is the regenerate person a paradox to the world and to himself?"
+ ],
+ "terms": [
+  {
+   "term": "New theology",
+   "note": "Spurgeon's label for liberalising trends of the 1880s that softened doctrines like divine sovereignty, connected to the Downgrade Controversy."
+  },
+  {
+   "term": "Moffat or a Livingstone",
+   "note": "Robert Moffat and David Livingstone, celebrated Scottish missionaries to Africa in the nineteenth century."
+  },
+  {
+   "term": "Aeolian harp",
+   "note": "A stringed instrument played by the wind blowing across its strings, named after Aeolus, Greek god of winds."
+  },
+  {
+   "term": "Unction",
+   "note": "An old word for the anointing or felt spiritual power of the Holy Spirit resting on preaching."
+  }
+ ],
+ "topics": [
+  "The Holy Spirit",
+  "The New Birth",
+  "The Sovereignty of God",
+  "Sanctification"
+ ],
+ "id": "2067",
+ "model": "claude-opus-5-5",
+ "generated": "2026-11-29",
+ "usage": {
+  "input_tokens": 7785,
+  "output_tokens": 2140,
+  "cache_read_input_tokens": 3984,
+  "cache_creation_input_tokens": 0
+ }
+}
