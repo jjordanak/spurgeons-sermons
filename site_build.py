@@ -534,7 +534,8 @@ def run_pagefind(site):
     try:
         subprocess.run(cmd, check=True)
     except (FileNotFoundError, subprocess.CalledProcessError) as e:
-        print(f"Pagefind failed ({e}). Install it with: pip install 'pagefind[extended]'")
+        sys.exit(f"Pagefind failed ({e}). Install it with: pip install 'pagefind[extended]', "
+                 "or build without the search index: spurgeon.py build --no-index")
 
 
 def build_home(meta, volumes, total_words, years):
