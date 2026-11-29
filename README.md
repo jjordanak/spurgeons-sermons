@@ -59,7 +59,14 @@ The sermons are public domain. The text is the Spurgeon Gems edition as collecte
 starting a new paragraph at each of his divisions (I., II., ...); separates the printed heading, the text, the Scripture
 reading, the hymns, the exposition and the editors' notes; strips leftover running heads; repairs the cross-references whose
 promotional text the source had cut out; and takes the date preached from the printed heading (the source sometimes gives
-the publication date instead). To re-import after the source is updated:
+the publication date instead).
+
+It also puts back the **King James wording of Scripture** (`kjv.py`, using the public-domain KJV in `data/kjv.json`). The
+source edition modernised Bible quotations ("you" for "ye", "believes" for "believeth"). Any stretch of six or more words that
+lines up with a KJV passage word for word, apart from those modernisations, is replaced with the KJV words; stretches never
+cross a quotation mark or the end of a sentence, so Spurgeon's own words and loose paraphrases stay as printed. The text under
+each sermon's title is matched against its reference. About 98,000 passages are restored. `import --no-kjv` keeps the
+modernised wording. To re-import after the source is updated:
 
 ```bash
 git clone https://github.com/elcafe7/spurgeon-json ../spurgeon-json

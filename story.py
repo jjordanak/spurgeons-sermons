@@ -147,7 +147,7 @@ preach the gospel to great multitudes.</p>
 <p>On Sunday 6 January 1850, aged fifteen, a snowstorm stopped him on his way to church and he turned into a small
 Primitive Methodist chapel in Artillery Street, Colchester. He told the story many times; this is how he told it in the first
 week of the Metropolitan Tabernacle:</p>
-<blockquote class="pull"><p>{qtext('snow')} … The text was, “Look unto Me, and be you saved, all the ends of the earth.” … {qtext('miserable')}
+<blockquote class="pull"><p>{qtext('snow')} … The text was, “Look unto me, and be ye saved, all the ends of the earth.” … {qtext('miserable')}
 … “{qtext('look')}</p><cite>{s('375')}, 1861. {qlink('look', root)}</cite></blockquote>
 <p>Six years later, on the anniversary, he preached on the same text, Isaiah 45:22, and told the story again:
 <q>{qtext('looked')}.</q> <q>{qtext('never_forget')}.</q> ({s('60')})</p>

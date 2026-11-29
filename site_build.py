@@ -776,7 +776,12 @@ by other ministers ({', '.join(E(m['preacher']) for m in others)}) and reports o
 <h2>Where the text comes from</h2>
 <p>The sermons are in the public domain. The text is the <a href="https://www.spurgeongems.org/">Spurgeon Gems</a>
 edition (a re-typeset text of the original Passmore &amp; Alabaster volumes, lightly modernised in spelling and in forms such as
-“you” for “thee”), as gathered, checked and tagged in the <a href="https://github.com/elcafe7/spurgeon-json">spurgeon-json</a> collection.
+“you” for “thee”), as gathered, checked and tagged in the <a href="https://github.com/elcafe7/spurgeon-json">spurgeon-json</a> collection.</p>
+<p><b>Scripture is in the King James Version.</b> Spurgeon preached from the Authorised (King James) Version, but the edition
+modernised the wording of his Bible quotations too. On this site the KJV wording has been put back: about 98,000 passages in the
+sermons and expositions, wherever the printed words line up with the KJV word for word apart from the modernisation
+(“ye” for “you”, “believeth” for “believes”, “for ever” for “forever” and so on), and the text printed under each sermon’s title.
+Where Spurgeon paraphrased or quoted loosely, his words are left as printed. The KJV text is the public-domain Authorised Version.
 For this site the page breaks of that edition were removed and the text divided into paragraphs at sentence boundaries,
 following his numbered divisions; the paragraph breaks are therefore approximate. In a few hundred places the source edition’s
 own web links had been cut out of the text, leaving small gaps. If you find an error, please
