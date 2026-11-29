@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 from dates import heading_dates  # noqa: E402
-from sermon_text import clean_sermon, write_text  # noqa: E402
+from sermon_text import clean_sermon, title_from_heading, write_text  # noqa: E402
 
 DATA = os.path.join(HERE, "data")
 TEXTS = os.path.join(HERE, "texts")
@@ -36,6 +36,7 @@ def clean_title(t):
     t = t.strip()
     t = re.sub(r"\s+N[oO0]\.?\s*\d+[A-Z]?\s*$", "", t)            # 'The Tabernacle of the Most High No 267'
     t = re.sub(r"\s+\d+[A-Z]\s+Written at .*$", "", t)          # 'The Numbered People 1457B Written at Mentone,'
+    t = re.sub(r"\*+$", "", t.strip())                          # 'His Own Funeral Sermon*' (a footnote mark)
     t = re.sub(r"—\s+", "—", t)
     t = re.sub(r"\s+", " ", t)
     return t.strip(" ,")
@@ -106,7 +107,8 @@ def cmd_import(args):
                 "label": number_label(s, sid),
                 "series": v["series"],
                 "volume": v["volume"],
-                "title": ov.get("title") or clean_title(s["title"]),
+                "title": ov.get("title") or (clean_title(s["title"]) if len(s["title"]) <= 100
+                                             else title_from_heading(doc["heading"]) or clean_title(s["title"])[:100]),
                 "scripture": s.get("scripture"),
                 "date": date,
                 "year": int(date[:4]) if date else None,

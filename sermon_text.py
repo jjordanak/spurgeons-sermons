@@ -369,6 +369,30 @@ def _cut_sections(body):
     return main, sections
 
 
+def title_from_heading(heading):
+    """'AN APPEAL TO SINNERS NO. 219 A SERMON ...' -> 'An Appeal to Sinners'; for the series preamble of Nos. 1882-1884,
+    keep the last part ('RETROSPECT—“THE LORD HAS BLESSED”')."""
+    m = re.match(r"(.+?)\s+NOS?\.?\s*\d", heading)
+    if not m:
+        return None
+    t = m.group(1).strip()
+    if "]" in t:
+        t = re.split(r"\]\.?\s+", t)[-1]
+    words = []
+    for i, w in enumerate(t.split()):
+        core = re.sub(r"[^A-Za-z]", "", w)
+        if core.isupper() and len(core) > 0:
+            lw = w.lower()
+            if i == 0 or core not in {"AND", "OF", "THE", "TO", "IN", "A", "AN", "FOR", "OR", "BY", "AT", "ON", "WITH", "FROM", "UPON", "BUT", "NOR", "AS"}:
+                j = next((k for k, ch in enumerate(lw) if ch.isalpha()), 0)
+                lw = lw[:j] + lw[j].upper() + lw[j + 1:]
+                lw = re.sub(r"([—\-“‘])([a-z])", lambda x: x.group(1) + x.group(2).upper(), lw)
+            words.append(lw)
+        else:
+            words.append(w)
+    return " ".join(words)
+
+
 def _title_caps(s):
     """'1 JOHN 5 AND PSALM 23' -> '1 John 5 and Psalm 23' (only words printed in capitals change)."""
     small = {"AND", "OF", "THE", "TO", "IN", "WITH", "FROM", "ON", "A", "AT", "BY", "FOR", "OR", "AS", "BUT", "NOR", "AN", "UPON"}
@@ -394,6 +418,10 @@ def _sentence_case_heading(s):
 def clean_sermon(rec):
     """Return a dict: heading, text_line, paras (list of str), sections (list of dicts)."""
     raw = rec["text"]
+    preface = None
+    pm = re.search(r"_{8,}", raw[:15000])
+    if pm and re.search(r"\bNOS?\.?\s*\d", raw[pm.end():pm.end() + 400]):
+        preface, raw = raw[:pm.start()].strip(), raw[pm.end():].strip()      # a letter printed before the sermon
     if "[See" in raw:
         raw = _fix_see_refs(raw)
     if "Read/download" in raw or "for all 63 volumes" in raw:
@@ -426,6 +454,9 @@ def clean_sermon(rec):
             ps = paragraphs(seg, target=120)
         if ps:
             sections.append({"kind": kind, "title": title, "paras": ps})
+    if preface:
+        sections.insert(0, {"kind": "preface", "title": "A letter from Mr. Spurgeon, printed with this sermon",
+                            "paras": paragraphs(_join_pages(preface), target=120)})
     return {"heading": heading, "text_line": text_line, "paras": paras, "notes": notes, "sections": sections,
             "preacher": preacher_of(heading)}
 

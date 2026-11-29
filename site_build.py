@@ -10,6 +10,7 @@ import subprocess
 import sys
 
 from bible import BOOKS, BY_ID, ORDER, fmt_ref, parse_ref
+import story
 from sermon_text import read_text
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -61,7 +62,7 @@ def words_label(n):
 # ------------------------------------------------------------------------------------------------
 # page frame
 # ------------------------------------------------------------------------------------------------
-NAV = [("", "Home"), ("search/", "Search"), ("sermons/", "Sermons"), ("scripture/", "Scripture"), ("about/", "About")]
+NAV = [("", "Home"), ("search/", "Search"), ("sermons/", "Sermons"), ("scripture/", "Scripture"), ("story/", "His Story"), ("about/", "About")]
 
 
 def page(path, title, body, root, desc="", active="", slim=False, scripts=(), head_extra="", canonical=None):
@@ -100,7 +101,7 @@ def page(path, title, body, root, desc="", active="", slim=False, scripts=(), he
 <footer class="site"><div class="wrap">
 Sermon texts: the New Park Street Pulpit and Metropolitan Tabernacle Pulpit (public domain), from the
 <a href="https://www.spurgeongems.org/">Spurgeon Gems</a> edition via
-<a href="https://github.com/elcafe7/spurgeon-json">spurgeon-json</a>. <a href="{root}about/">About this site</a>.
+<a href="https://github.com/elcafe7/spurgeon-json">spurgeon-json</a>. <a href="{root}about/site/">About this website</a>.
 </div></footer>
 {sc}
 </body>
@@ -260,7 +261,8 @@ def sermon_page(m, doc, study, prev_m, next_m, same_chapter, linker, vol):
         for n, num, t in divs:
             toc.append(f'<li><a href="#p{n}">{num}. {E(t)}</a></li>')
         toc.append("</ol>")
-    secs = [s for s in doc["sections"] if s["paras"]]
+    secs = [s for s in doc["sections"] if s["paras"] and s["kind"] != "preface"]
+    prefaces = [s for s in doc["sections"] if s["paras"] and s["kind"] == "preface"]
     if secs:
         toc.append("<h4>After the sermon</h4><ol>")
         for k, s in enumerate(secs):
@@ -337,6 +339,7 @@ def sermon_page(m, doc, study, prev_m, next_m, same_chapter, linker, vol):
 <div id="sermon-pane" class="reader">
 <aside class="toc" data-pagefind-ignore>{''.join(toc)}</aside>
 <div class="body">
+{''.join(f'<aside class="preface" data-pagefind-ignore><h2>{E(pf["title"])}</h2>' + "".join(render_para(p, root, linker) for p in pf["paras"]) + '</aside>' for pf in prefaces)}
 {paras_html}
 {''.join(sec_html)}
 <div data-pagefind-ignore>{source}</div>
@@ -516,12 +519,16 @@ def build(args):
 
     total_words = sum(m["words"] for m in meta)
     years = [m["year"] for m in meta if m.get("year")]
-    build_home(meta, volumes, total_words, years)
+    daily = build_home(meta, volumes, total_words, years)
     build_list(meta, volumes)
     build_volumes(meta, volumes)
     build_scripture(meta, texts, cites)
     build_search()
     build_about(meta, volumes, total_words, studies)
+    story.check_quotes()
+    story.life_page(page, meta)
+    n_slides = story.story_page(SITE, meta, texts, daily, FONTS, collections.Counter(m["year"] for m in meta if m.get("year")))
+    print(f"  About page and His Story ({n_slides} slides)")
     build_misc(meta)
     print(f"Site written to {os.path.relpath(SITE, HERE)}/ ({len(meta)} sermons, {len(studies)} with study guides).")
     if not args.no_index:
@@ -572,6 +579,10 @@ or <a href="#" id="random">open one at random</a>.</p>
 <div class="portrait" id="pick"><p class="muted">Loading today’s sermon…</p></div>
 </section>
 {daily_js}
+<a class="banner" href="story/">
+<img src="assets/img/portrait-1885.jpg" alt="">
+<span><b>His Story</b> The life of the “Prince of Preachers” in 23 slides: the snowy morning he was converted, the crowds,
+the disaster, the depression, the last sermon.</span><span class="banner-go">Watch ▶</span></a>
 <div class="tiles">
 <div class="tile"><b>{len(meta):,}</b><span>sermons</span></div>
 <div class="tile"><b>63</b><span>volumes, 1855–1917</span></div>
@@ -591,6 +602,7 @@ or <a href="#" id="random">open one at random</a>.</p>
 """
     page("index.html", SITE_NAME, body, root, active="",
          desc=f"Read and search all {len(meta):,} sermons of C. H. Spurgeon: the New Park Street Pulpit and Metropolitan Tabernacle Pulpit, by Scripture, date and volume.")
+    return daily
 
 
 def hash_id(s):
@@ -738,10 +750,12 @@ def build_search():
 
 
 def build_about(meta, volumes, total_words, studies):
-    root = "../"
+    root = "../../"
     others = [m for m in meta if m.get("preacher")]
     body = f"""<div class="narrow">
-<h1 style="margin-top:0">About this site</h1>
+<nav class="crumbs"><a href="{root}">Home</a> › <a href="{root}about/">About</a> › This website</nav>
+<h1 style="margin-top:0">About this website</h1>
+<p class="muted">For Spurgeon’s life, see <a href="{root}about/">About Spurgeon</a> or watch <a href="{root}story/">His Story</a>.</p>
 <p>{SITE_NAME} gathers the complete published sermons of Charles Haddon Spurgeon (1834–1892), pastor of the
 New Park Street Chapel and then the Metropolitan Tabernacle in London, so that anyone can read them, search them and find
 what he preached on any passage of Scripture.</p>
@@ -776,7 +790,7 @@ They are marked as AI-written and should be read alongside the sermon itself.</p
 <p class="muted small">Built {dt.date.today():%B %-d, %Y}. Site source: <a href="https://github.com/jjordanak/spurgeons-sermons">github.com/jjordanak/spurgeons-sermons</a>.</p>
 </div>
 """
-    page("about/index.html", "About", body, root, active="about/",
+    page("about/site/index.html", "About this website", body, root, active="about/",
          desc="About Spurgeon's Sermons: the sources and how the site was made.")
 
 
@@ -785,7 +799,7 @@ def build_misc(meta):
 <p>That page isn’t here. Try the <a href="/spurgeons-sermons/">home page</a>, <a href="/spurgeons-sermons/search/">search</a>
 or the <a href="/spurgeons-sermons/sermons/">list of sermons</a>.</p>"""
     page("404.html", "Page not found", body, "/spurgeons-sermons/", desc="")
-    urls = [SITE_URL, SITE_URL + "search/", SITE_URL + "sermons/", SITE_URL + "scripture/", SITE_URL + "about/"]
+    urls = [SITE_URL, SITE_URL + "search/", SITE_URL + "sermons/", SITE_URL + "scripture/", SITE_URL + "story/", SITE_URL + "about/", SITE_URL + "about/site/"]
     urls += [f"{SITE_URL}sermons/{m['id']}/" for m in meta]
     urls += [f"{SITE_URL}volumes/{v}/" for v in sorted({m['volume'] for m in meta})]
     urls += [f"{SITE_URL}scripture/{slug(b[1])}/" for b in BOOKS]

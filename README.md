@@ -13,6 +13,11 @@ Live site: https://jjordanak.github.io/spurgeons-sermons/
 * **Sermon pages**: the text with his numbered divisions as an outline, a link on every paragraph, Scripture read and
   hymns sung, his exposition of the reading, previous/next, and other sermons on the same chapter.
 * **Home**: a sermon for each day of the year, sermons preached on today's date, and well-known sermons.
+* **His Story** (`/story/`): his life in 23 full-screen slides: animated numbers and charts drawn from the sermons
+  themselves, period pictures, and his own words linked to the paragraph they come from. Arrow keys, swipe, dots, autoplay (P),
+  full screen (F); every slide has its own link (`/story/#10`).
+* **About** (`/about/`): an illustrated biography with a timeline, including what he struggled with (depression, illness,
+  criticism, controversy). Information about the website itself is at `/about/site/`.
 
 ## Layout
 
@@ -23,7 +28,8 @@ Live site: https://jjordanak.github.io/spurgeons-sermons/
 | `texts/<id>.txt` | The cleaned text of each sermon (plain text; see the format in `sermon_text.py`). Can be corrected by hand |
 | `study/<id>.json` | AI study guides (only a few so far, see below) |
 | `overrides.json` | Hand fixes to titles and other fields, by sermon id |
-| `web/` | Stylesheet, scripts and icon copied into the site |
+| `web/` | Stylesheets, scripts, icon and pictures (`web/img/`, public domain, sources in `web/img/credits.json`) copied into the site |
+| `story.py` | The About page and the His Story slideshow. Every quotation of Spurgeon is listed in `QUOTES` with its sermon and paragraph, and the build warns if one no longer matches the text |
 | `spurgeon.py` | The command line: `import`, `study`, `build` |
 
 Sermon ids are the sermon numbers; the lettered half-numbers printed in Vol. 25 and 27 are `1451a`, `1451b`, and so on.
